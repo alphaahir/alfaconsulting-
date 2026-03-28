@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Alfa Consulting</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Alfa <span class="highlight">Consulting</span></span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="tel:+9990266719" class="btn btn-outline mobile-hide">Call Us</a>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="tel:+9990266719" class="btn btn-primary">Call Now</a></li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>About Us</h1>
+            <p>Your reliable partner for industrial and commercial electrical supplies since 2010.</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="section">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 50px; align-items: center;">
+                <div>
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 20px;">Who We Are</h2>
+                    <p style="font-size: 1.1rem; color: #555; margin-bottom: 20px;">Alfa Consulting is a leading distributor and vendor of electrical supplies, specializing in bulk orders for contractors, builders, and large-scale industrial projects. With over a decade of experience, we pride ourselves on delivering top-tier products from the industry's most trusted manufacturers.</p>
+                    <p style="font-size: 1.1rem; color: #555; margin-bottom: 30px;">Our mission is simple: To provide high-quality materials rapidly and reliably, ensuring your project timelines are never compromised.</p>
+                    <a href="contact.html" class="btn btn-primary btn-large">Get in Touch</a>
+                </div>
+                <div style="background-color: var(--color-light); padding: 50px; border-radius: 12px; border-left: 5px solid var(--color-secondary);">
+                    <h3 style="font-size: 1.5rem; color: var(--color-primary); margin-bottom: 20px;">Our Core Values</h3>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                            <span style="font-size: 1.5rem;">🌟</span> <strong>Quality Assurance</strong> - Only genuine and certified goods.
+                        </li>
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                            <span style="font-size: 1.5rem;">⏱️</span> <strong>Speed & Efficiency</strong> - Fast order processing and delivery.
+                        </li>
+                        <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                            <span style="font-size: 1.5rem;">🤝</span> <strong>Customer First</strong> - Dedicated support via WhatsApp and Call.
+                        </li>
+                        <li style="margin-bottom: 0px; display: flex; align-items: center; gap: 10px;">
+                            <span style="font-size: 1.5rem;">💰</span> <strong>Competitive Pricing</strong> - Best market rates for bulk supplies.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; text-align: center;">
+                <div style="padding: 30px; background: var(--color-white); border-radius: 12px; box-shadow: var(--shadow-sm);">
+                    <h4 style="font-size: 3rem; color: var(--color-primary); font-weight: 800; margin-bottom: 10px;">10+</h4>
+                    <p style="color: var(--color-gray); font-weight: 600;">Years of Experience</p>
+                </div>
+                <div style="padding: 30px; background: var(--color-white); border-radius: 12px; box-shadow: var(--shadow-sm);">
+                    <h4 style="font-size: 3rem; color: var(--color-primary); font-weight: 800; margin-bottom: 10px;">500+</h4>
+                    <p style="color: var(--color-gray); font-weight: 600;">Projects Supplied</p>
+                </div>
+                <div style="padding: 30px; background: var(--color-white); border-radius: 12px; box-shadow: var(--shadow-sm);">
+                    <h4 style="font-size: 3rem; color: var(--color-primary); font-weight: 800; margin-bottom: 10px;">50+</h4>
+                    <p style="color: var(--color-gray); font-weight: 600;">Partnered Brands</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Alfa Consulting. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" class="floating-wa whatsapp-link" aria-label="Chat on WhatsApp" data-msg="Hi Alfa Consulting, I have a query about your company.">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="#fff"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

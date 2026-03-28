@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Alfa Consulting</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Alfa <span class="highlight">Consulting</span></span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html" class="active">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="tel:+9990266719" class="btn btn-outline mobile-hide">Call Us</a>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html" class="active">Contact Us</a></li>
+            <li><a href="tel:+9990266719" class="btn btn-primary">Call Now</a></li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Get In Touch</h1>
+            <p>Ready to fulfill your electrical supply requirements? Contact us today for priority processing.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container contact-grid">
+            
+            <!-- Contact Information -->
+            <div class="contact-info-card">
+                <h3>Contact Information</h3>
+                
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div class="info-text">
+                        <h4>Call Us Directly</h4>
+                        <p><a href="tel:+9990266719">+91 999 026 6719</a></p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">💬</div>
+                    <div class="info-text">
+                        <h4>WhatsApp Us</h4>
+                        <p><a href="#" class="whatsapp-link" data-msg="Hi Alfa Consulting, I have a request regarding supplies.">Message Us Now</a></p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-text">
+                        <h4>Visit Our Office</h4>
+                        <p>123 Industrial Avenue,<br>Tech Park Area, City 45678</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div class="info-text">
+                        <h4>Email Us</h4>
+                        <p><a href="mailto:sales@alfaconsulting.com">sales@alfaconsulting.com</a></p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 40px;">
+                    <a href="tel:+9990266719" class="btn btn-secondary btn-large" style="margin-right: 10px; margin-bottom: 10px;">Call Now</a>
+                    <a href="#" class="btn btn-whatsapp btn-large whatsapp-link" data-msg="Hi Alfa Consulting, I need electrical supplies">WhatsApp Us</a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div>
+                <form id="contactForm" class="contact-form">
+                    <h3 style="font-size: 1.8rem; color: var(--color-primary); margin-bottom: 25px;">Send Us Your Requirement</h3>
+                    
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" class="form-control" placeholder="John Doe" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" class="form-control" placeholder="+123456789" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="requirement">Your Requirement *</label>
+                        <textarea id="requirement" name="requirement" class="form-control" placeholder="E.g., I need a quote for 100 industrial sockets and 500m of armoured cables." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-large btn-block">Submit Request via WhatsApp</button>
+                    <p style="text-align: center; margin-top: 15px; font-size: 0.85rem; color: var(--color-gray);">Your request will instantly be sent securely via WhatsApp.</p>
+                </form>
+            </div>
+            
+        </div>
+
+        <!-- Google Maps Embed -->
+        <div class="container">
+            <div class="map-container">
+                <!-- Embedded Google Map using standard iframe, pointing to a general coordinates to show a map -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1000!2d-122.083!3d37.422!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDI1JzE5LjIiTiAxMjLCsDA0JzU4LjgiVw!5e0!3m2!1sen!2sus!4v1611111111111" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Alfa Consulting. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
